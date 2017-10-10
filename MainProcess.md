@@ -3,8 +3,8 @@
 Here's a suggestion - it might give you ideas on how to improve it:
 
 * user executes the script
- * optionally provides [[CLI parameters]]
- * if CLI parameters are absent, values are fetched from user config
+  * optionally provides [[CLI parameters]]
+  * if CLI parameters are absent, values are fetched from user config
 ** if user configs are absent, default values are used
 * download from bank (if specified in user config; default no)
 ** (magic happens?)
