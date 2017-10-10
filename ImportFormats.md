@@ -7,6 +7,8 @@ _Note: apparently the [[table formatting|https://help.github.com/articles/organi
 | Austria | Raiffeisen Konto | elbi_umsaetze_*.csv | csv | Date | Payee | skip | Amount | skip | Timestamp |
 | Austria | Raiffeisen VISA | finstatus_*.csv | csv | Date | Payee | Outflow | Inflow | Running Balance |
 | USA | nocalla's bank |  | csv | Date | Payee | Outflow | Inflow | Running Balance |
+
+
 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |
