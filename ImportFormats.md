@@ -14,6 +14,7 @@ Country | Bank name | Bank export file pattern | Bank export format | col1 | col
 --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---
 Austria | Raiffeisen Konto | elbi_umsaetze_*.csv | Date | Payee | skip | Amount | skip | Timestamp
 Austria | Raiffeisen VISA | finstatus_*.csv | csv | Date | Payee | Outflow | Inflow | skip
+Germany | "SpaKa" from heysl | ? | csv | Auftragskonto | Buchungstag | Valutadatum | Buchungstext | Verwendungszweck | Beguenstigter/Zahlungspflichtiger | Kontonummer | BLZ | Betrag | Waehrung | Info
 USA | nocalla's bank | TransactionExport.csv | csv | Date | Payee | Outflow | Inflow | Running Balance
  |  |  |  |  |  |  |  |  |  |  |  | 
  |  |  |  |  |  |  |  |  |  |  |  | 
