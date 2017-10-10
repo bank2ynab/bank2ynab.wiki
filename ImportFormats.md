@@ -3,6 +3,7 @@ Suggestion: Let's sort this alphabetically by country, then alphabetically by ba
 _Note: apparently the [[table formatting|https://help.github.com/articles/organizing-information-with-tables/]] doesn't work?_
 
 Country | Bank name
+--- | ---
 Country | Bank name
 Country | Bank name
 
