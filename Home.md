@@ -4,6 +4,7 @@ For starters, let's try to create a common specification for the project.
 
 Important elements would be:
 
+* **[[overall process flow|MainProcess]],** where we try to determine what the scripts should do on a high level.
 * **[[script languages|ScriptLanguages]],** and how to ensure reasonable feature parity between them.
 * **[[user configs|userConfigs]],** and how to achieve a cross-language configuration for best ease of use. What parameters do we want?
 * **[[import formats|ImportFormats]],** how to achieve a cross-language specification, and how to easily add more banks.
