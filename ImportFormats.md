@@ -6,13 +6,10 @@ Country | Bank name | Bank export file pattern | Bank export format | col1 | col
 --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---
 Austria | Raiffeisen Konto | elbi_umsaetze_*.csv | Date | Payee | skip | Amount | skip | Timestamp
 Austria | Raiffeisen VISA | finstatus_*.csv | csv | Date | Payee | Outflow | Inflow | skip
-
-
-
-USA | nocalla's bank |  | csv | Date | Payee | Outflow | Inflow | Running Balance |
- |  |  |  |  |  |  |  |  |  |  |  |  |
- |  |  |  |  |  |  |  |  |  |  |  |  |
- |  |  |  |  |  |  |  |  |  |  |  |  |
- |  |  |  |  |  |  |  |  |  |  |  |  |
- |  |  |  |  |  |  |  |  |  |  |  |  |
+USA | nocalla's bank | TransactionExport.csv | csv | Date | Payee | Outflow | Inflow | Running Balance
+ |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  | 
 
