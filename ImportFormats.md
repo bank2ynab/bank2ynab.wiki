@@ -1,4 +1,12 @@
-YNAB documentation: [File Based Importing](https://www.youneedabudget.com/fbi/)
+YNAB documentation: [File Based Importing](https://www.youneedabudget.com/fbi/):
+
+* QFX and OFX (recommended)
+* QIF
+* CSV (last resort!)
+
+## CSV import
+
+We're going to choose CSV because only some banks might offer QFX or QIF formats while most banks offer CSV either as default or as fallback.
 
 Suggestion: Let's sort this alphabetically by country, then alphabetically by bank name:
 
