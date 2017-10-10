@@ -1,0 +1,1 @@
+I've added a [[brainstorm for user-config parameters|https://github.com/torbengb/bank2ynab/issues/3]] as a new ticket.
