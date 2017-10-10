@@ -1,4 +1,4 @@
-Welcome to the bank2ynab wiki!
+## Welcome to the bank2ynab wiki!
 
 For starters, let's try to create a common specification for the project.
 
