@@ -10,7 +10,7 @@ We're going to choose CSV because only some banks might offer QFX or QIF formats
 
 Suggestion: Let's sort this alphabetically by country, then alphabetically by bank name:
 
-Country | Bank name | Bank export file pattern | Bank export format | col1 | col2 | col3 | col4 | col5 | col6 | col7 | col8 | col9 | col10 | col11 | col12 | col13 | col14 | col15 | col16 | col17 | col18 | col19 | col20 | col21 | col22 | col23
+Country | Bank name | Bank export file pattern | Bank export format | col1 | col2 | col3 | col4 | col5 | col6 | col7 | col8 | col9 | col10 | col11 | col12 | col13 | col14 | col15 | col16 | col17 | col18 | col19
 --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---
 Austria | Raiffeisen Konto | elbi_umsaetze_*.csv | Date | Payee | skip | Amount | skip | Timestamp
 Austria | Raiffeisen VISA | finstatus_*.csv | csv | Date | Payee | Outflow | Inflow | skip
