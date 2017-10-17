@@ -8,7 +8,9 @@ YNAB documentation: [File Based Importing](https://www.youneedabudget.com/fbi/):
 
 We're going to choose CSV because only some banks might offer QFX or QIF formats while most banks offer CSV either as default or as fallback.
 
-Suggestion: Let's sort this alphabetically by country, then alphabetically by bank name:
+Suggestion: Let's sort this alphabetically by country, then alphabetically by bank name.
+
+**Note:** Column headers in YNAB are named `date, payee, category, memo, outflow, inflow`. Use the same labels for the import columns, and use `skip` or anything else for irrelevant columns.
 
 Country | Bank name | Bank export file pattern | Bank export format | col1 | col2 | col3 | col4 | col5 | col6 | col7 | col8 | col9 | col10 | col11 | col12 | col13 | col14 | col15 | col16 | col17 | col18 | col19
 --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---
