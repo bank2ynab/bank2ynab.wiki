@@ -15,8 +15,9 @@ YNAB expects these columns in this order: `Date,Payee,Category,Memo,Outflow,Infl
 
 In the following examples, it is assumed that *column `9`* contains the relevant source data. Note that your plugin should only read each source column once. (The plugin *can* put the same source column into more than one target column, but it would typically not make sense to do so.)
 
-* For all of the below, note that Python starts counting at zero. So the first column in a row would be referenced as `[0]`, not `[1]`!
-* Each example must be written on a line by itself, and make sure to preserve the indentation!
+* Please note:
+  * For all of the below, note that Python starts counting at zero. So the first column in a row would be referenced as `[0]`, not `[1]`!
+  * Each example must be written on a line by itself, and make sure to preserve the indentation!
 
 1. `Date`: YNAB's date format is "DD/MM/YYYY".
    * If your CSV has this, then you only need to specify: `tmp["Date"] = row[9]` where `9` is the column number in the input file.  
