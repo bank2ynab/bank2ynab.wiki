@@ -18,13 +18,13 @@ In the following examples, it is assumed that *column `9`* contains the relevant
 * For all of the below, note that Python starts counting at zero. So the first column in a row would be referenced as `[0]`, not `[1]`!
 * Each example must be written on a line by itself, and make sure to preserve the indentation!
 
-1. `DATE STUFF`: YNAB's date format is "DD/MM/YYYY".
+1. `Date`: YNAB's date format is "DD/MM/YYYY".
    * If your CSV has this, then you only need to specify: `tmp["Date"] = row[9]` where `9` is the column number in the input file.  
    * If your file uses a different date format, then you need two lines. First read the date into a variable using `date = row[9]` and then build the actual date using substrings, for instance when source format is "DD-MM-YYYY" with delimiters: `tmp["Date"] = date[0:1] + '/' + date[3:4] + '/' + date[6:9]` (remember that Python counts from zero!) See [[date formatting|DateFormatting]] for details.
-1. PAYEE STUFF: Specify `tmp["Payee"] = row[9]` where `9` is the column number in the input file.
-1. CATEGORY STUFF: Specify `tmp["Category"] = row[9]` or `tmp["Category"] = ''` for no category.
-1. MEMO STUFF: Specify `tmp["Memo"] = row[9]` or `tmp["Memo"] = ''` for no memo.
-1. AMOUNT STUFF:  
+1. `Payee`: Specify `tmp["Payee"] = row[9]` where `9` is the column number in the input file.
+1. `Category`: Specify `tmp["Category"] = row[9]` or `tmp["Category"] = ''` for no category.
+1. `Memo`: Specify `tmp["Memo"] = row[9]` or `tmp["Memo"] = ''` for no memo.
+1. `Inflow`, `Outflow`:  
    * YNAB accepts positive values in `Inflow` and `Outflow` and treats them as they are: `tmp["Inflow"] = row[9]` and `tmp["Outflow"] = row[9]`.  
    * If the input file only has one amount column that uses negative values for outflows, then we can map that too: `tmp["Inflow"] = row[9]` and `tmp["Outflow"] = ''`.  
    * If there is only one amount column, and another column uses a value to indicate whether the amount is an inflow or an outflow, then use an `if/else` block:
