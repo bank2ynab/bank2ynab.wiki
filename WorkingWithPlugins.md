@@ -22,8 +22,8 @@ In the following examples, it is assumed that *column `9`* contains the relevant
    * If your CSV has this, then you only need to specify: `tmp["Date"] = row[9]` where `9` is the column number in the input file.  
    * If your file uses a different date format, then you need two lines. First read the date into a variable using `date = row[9]` and then build the actual date using substrings, for instance when source format is "DD-MM-YYYY" with delimiters: `tmp["Date"] = date[0:1] + '/' + date[3:4] + '/' + date[6:9]` (remember that Python counts from zero!) See [[date formatting|DateFormatting]] for details.
 1. PAYEE STUFF: Specify `tmp["Payee"] = row[9]`
-1. CATEGORY STUFF: Specify `tmp["Category"] = row[9]`
-1. MEMO STUFF: Specify `tmp["Memo"] = row[9]`
+1. CATEGORY STUFF: Specify `tmp["Category"] = row[9]` or `tmp["Category"] = ''` for no category.
+1. MEMO STUFF: Specify `tmp["Memo"] = row[9]` or `tmp["Memo"] = ''` for no memo.
 1. AMOUNT STUFF:  
    * YNAB accepts positive values in `Inflow` and `Outflow` and treats them as they are: `tmp["Inflow"] = row[9]` and `tmp["Outflow"] = row[9]`.  
    * If the input file only has one amount column that uses negative values for outflows, then we can map that too: `tmp["Inflow"] = row[9]` and `tmp["Outflow"] = ''`.  
