@@ -5,8 +5,10 @@ Plugins are only necessary in those cases when the YNAB conversion is more than 
 ## How?
 
 1. To create a new plugin, it's usually best to copy the contents of an existing plugin and use that as a template, because the differences will be relatively small. 
-1. Use "replace all" to rename "TemplateBank" into a descriptive name for the actual bank this plugin is for.
+1. Use "replace all" to rename "YourActualBank" into a descriptive name for the actual bank this plugin is for. (There are 4 occurrences.)
 1. For all of the below, note that Python starts counting at zero. So the first column in a row would be referenced as `[0]`, not `[1]`!
+1. Besides creating this plugin, you also need to reference it in `bank2ynab.conf` by adding the line `Plugin = YourActualBank` in the section about this bank.
+
 
 ### Sections you need to change
 
@@ -25,7 +27,7 @@ If your file uses a different date format, then you need two lines. First read t
 1. AMOUNT STUFF:  
 YNAB accepts positive values in `Inflow` and `Outflow` and treats them as they are: `tmp["Inflow"] = row[9]` and `tmp["Outflow"] = row[9]` where `9` is the column number in the input file.  
 If the input file only has one amount column that uses negative values for outflows, then we can map that too: `tmp["Inflow"] = row[9]` and `tmp["Outflow"] = ''` where `9` is the column number in the input file.  
-If there is only one amount column, and another column uses a value to indicate whether the amount is an inflow or an outflow, then do this: 
+If there is only one amount column, and another column uses a value to indicate whether the amount is an inflow or an outflow, then use an `if/else` block: 
 
         # C means inflow (credit), D means outflow (debit)
                         if row[10] == 'C':
