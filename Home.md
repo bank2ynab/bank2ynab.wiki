@@ -8,4 +8,5 @@ Important elements would be:
 * **[[script languages|ScriptLanguages]],** and how to ensure reasonable feature parity between them.
 * **[[user configs|userConfigs]],** and how to achieve a cross-language configuration for best ease of use. What parameters do we want?
 * **[[import formats|ImportFormats]],** how to achieve a cross-language specification, and how to easily add more banks.
-* **[[]]
+* **[[working with plugins|WorkingWithPlugins]]**
+* **[[date formatting|DateFormatting]]**
