@@ -13,3 +13,7 @@ We're going to choose CSV because only some banks might offer QFX or QIF formats
 `bank2ynab` is ready to support a large amount of bank formats. 
 [Here is a list of "format" tickets](https://github.com/torbengb/bank2ynab/issues?q=is%3Aissue+is%3Aopen+label%3A%22bank+format%22) we already know about, as well as [these survey results](https://docs.google.com/spreadsheets/d/1KmDkLWEx-aVMlUWpNXafovt6B9GbeDDZ2OruaOp_aqE/edit?usp=sharing).
 If you're missing *your* particular format, please [open a new ticket](https://github.com/torbengb/bank2ynab/issues/new) or [fill out this convenient survey form](https://goo.gl/forms/b7SNwTxmQFfnXlMf2)!
+
+### Default export filename unknown
+
+In some cases, we know all about a bank's format - except the default filename of the CSV file. When this happens, we still add the format to the configuration, but we include a note to users, urging them to report the correct default filename if they know it. The note links to the page [MissingDefaultFilename].
