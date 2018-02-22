@@ -1,6 +1,6 @@
 ## Why? When to use a plugin?
 
-Plugins are only necessary in those cases when the YNAB conversion is more than just rearranging the CSV columns. Typical use cases are files that use special date formats, and files that use a credit/debit flag in one column to indicate whether the transaction amount is an Inflow or Outflow. 
+Plugins are only necessary in those cases when the built-in conversion capabilities of `bank2ynab` don't suffice. The need for plugins diminishes as we improve the built-in conversion capabilities, but we still offer the extensibility.
 
 ## How?
 
