@@ -12,6 +12,10 @@ Steps of the program:
 1. Repeat from step 2 until no more files match.
 1. Display a summary of actions.
 
+#### Testing
+
+* We use [Travis](https://travis-ci.org/torbengb/bank2ynab/branches) for automated testing. Don't break it, keep Travis happy!
+
 #### A note on classes and functions ([source](https://github.com/torbengb/bank2ynab/issues/55#issuecomment-340228391))
 
 We have:
