@@ -1,0 +1,1 @@
+Didn't find what you were looking for in the wiki? Let us know by submitting a [new issue](https://github.com/torbengb/bank2ynab/issues/new).
