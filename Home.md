@@ -1,5 +1,13 @@
 ## Welcome to the bank2ynab wiki!
 
+This wiki is meant as a resource for users and for contributors, and we're building it as we go so don't be puzzled if information may be missing.
+
+### For users
+
+* [[FAQ]]: if we had a lot of users, these are the things we guess they'd frequently ask about.
+
+### For contributors
+
 For starters, let's try to create a common specification for the project.
 
 Important elements would be:
