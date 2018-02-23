@@ -1,1 +1,1 @@
-**Didn't find what you were looking for?** Let us know by submitting a [new issue](https://github.com/torbengb/bank2ynab/blob/develop/docs/CONTRIBUTING.md#reporting-bugs).
+**Didn't find what you were looking for?** Let us know by submitting a [new issue](https://github.com/torbengb/bank2ynab/blob/develop/docs/CONTRIBUTING.md#how-can-i-contribute).
