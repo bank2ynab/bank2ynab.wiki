@@ -8,9 +8,9 @@ This wiki is meant as a resource for users and for contributors, and we're build
 
 ### For contributors
 
-For starters, let's try to create a common specification for the project.
+Note the (draft) [[Contribution Guidelines|https://github.com/torbengb/bank2ynab/blob/develop/docs/CONTRIBUTING.md]] and of course the [[Code of Conduct|https://github.com/torbengb/bank2ynab/blob/develop/docs/CODE_OF_CONDUCT.md]].
 
-Important elements would be:
+For starters, let's try to create a common specification for the project. Important elements would be:
 
 * **[[overall process flow|MainProcess]],** where we try to determine what the scripts should do on a high level.
 * **[[script languages|ScriptLanguages]],** and how to ensure reasonable feature parity between them.
