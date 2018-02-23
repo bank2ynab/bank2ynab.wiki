@@ -8,7 +8,7 @@ This wiki is meant as a resource for users and for contributors, and we're build
 
 ### For contributors
 
-Note the (draft) [[Contribution Guidelines|https://github.com/torbengb/bank2ynab/blob/develop/docs/CONTRIBUTING.md]] and of course the [[Code of Conduct|https://github.com/torbengb/bank2ynab/blob/develop/docs/CODE_OF_CONDUCT.md]].
+Note the [[Code of Conduct|https://github.com/torbengb/bank2ynab/blob/develop/docs/CODE_OF_CONDUCT.md]] and the (draft) [[Contribution Guidelines|https://github.com/torbengb/bank2ynab/blob/develop/docs/CONTRIBUTING.md]].
 
 For starters, let's try to create a common specification for the project. Important elements would be:
 
