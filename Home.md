@@ -5,6 +5,7 @@ This wiki is meant as a resource for users and for contributors, and we're build
 ### For users
 
 * [[FAQ]]: if we had a lot of users, these are the things we guess they'd frequently ask about.
+* [[Debugging Guide]]: Follow these troubleshooting steps if things don't work as you expect.
 
 ### For contributors
 
