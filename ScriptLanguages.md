@@ -1,0 +1,1 @@
+The initial release is made with Python. Other languages could be added if there is interest and contributors can be found, but there doesn't seem to be a need for this.
