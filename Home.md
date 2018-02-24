@@ -17,3 +17,4 @@ Note the [[Code of Conduct|https://github.com/torbengb/bank2ynab/blob/develop/do
 * **[[import formats|ImportFormats]],** how to achieve a cross-language specification, and how to easily add more banks.
 * **[[working with plugins|WorkingWithPlugins]]:** why, when, and how to create a new plugin.
 * **[[date formatting|DateFormatting]],** especially when used in a plugin.
+* **[[publishing|PublishRelease]]** describes how a new release should be published.
