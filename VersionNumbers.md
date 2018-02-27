@@ -1,0 +1,12 @@
+I was looking for a useful guideline on when the version number ought to be increased. [A practical take on GitFlow and Semantic Versioning](https://www.fredonism.com/a-practical-take-on-gitflow-and-semantic-versioning) gives us a simple ruleset for this. This page is a mashup of those plus our own:
+
+1. Our version numbers (and Git tags) are named in the pattern of `v1.2.3-suffix`:
+   - Yes, we use the `v` prefix.
+   - We use [semantic versioning](https://semver.org/), so the numbering is `major.minor.patch`.
+   - There is no suffix in `master`. The suffix is only used in development and should match the current [[branch name|BranchingStrategy]]. A suffixed version number indicates the source version of the branch.
+1. We bump the version **in the `master` branch only.** 
+1. We bump the version in the `master` branch **after merging** from `develop` or from a hotfix branch.
+1. We publish the new release [[like this|PublishRelease]].
+1. After release, we merge the version back into `develop` to make sure that the develop branch is in sync with the latest release or hotfix.
+1. We ensure that each versioning tag is unique in the repo.
+1. We store the version number in the root `__init__.py` file.
