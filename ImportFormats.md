@@ -18,6 +18,8 @@ If you're missing *your* particular format, please [open a new ticket](https://g
 
 Dates are treated in a special way. See DateFormatting for details.
 
+-----
+
 ### Default export filename unknown
 
 In some cases, we know all about a bank's format - except the default filename of the CSV file. When this happens, we still add the format to the configuration, but we include a note to users, urging them to report the correct default filename if they know it. The note links to the page [[MissingDefaultFilename]].
