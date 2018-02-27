@@ -19,6 +19,8 @@ Dates in file names are parsed using regex. There is a comment block with useful
 # HH:MM:SS   ((0[1-9]|1[0-9]|2[0-3]):([0-5][0-9]):([0-5][0-9]))
 ```
 
+[Here is a regex sandbox](https://regex101.com/r/fOr9st/5) where we can test variations of the above. 
+
 ## Dates in data rows
 
 Dates in data rows are parsed using `%%` patterns. It's important to note that there must be two `%` for it to work.
