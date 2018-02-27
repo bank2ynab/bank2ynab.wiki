@@ -7,6 +7,7 @@ We follow a reasonably close approximation of [the GitFlow branching model](http
    - Bugfix development may branch off from here, and must merge back to here.
 1. We don't use a `release` branch (to stabilize the code) because our code is small.
    - A stable `development` may be merged into `master`.
+     - "Stable" means [Travis](https://travis-ci.org/torbengb/bank2ynab/branches) is happy: the build must be passing.
      - We realize that "stable" is subjective as long as our automated testing isn't complete. We accept this risk.
 1. The release branch is `master`.
    - No development in `master`!
