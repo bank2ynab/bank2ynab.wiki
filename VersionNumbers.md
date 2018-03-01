@@ -3,6 +3,9 @@ I was looking for a useful guideline on when the version number ought to be incr
 1. Our version numbers (and Git tags) are named in the pattern of `v1.2.3-suffix`:
    - Yes, we use the `v` prefix.
    - We use [semantic versioning](https://semver.org/), so the numbering is `major.minor.patch`.
+     - MAJOR increment means backwards-**incompatible** changes.
+     - MINOR increment means backwards-**compatible** changes.
+     - PATCH increment means **only bugfixes** and **no** functional changes.
    - There is no suffix in `master`. The suffix is only used in development and should match the current [[branch name|BranchingStrategy]]. A suffixed version number indicates the source version of the branch.
 1. We bump the version **in the `master` branch only.** 
 1. We bump the version in the `master` branch **after merging** from `develop` or from a hotfix branch.
