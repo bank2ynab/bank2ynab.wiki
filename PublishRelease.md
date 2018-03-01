@@ -35,11 +35,24 @@ We are implementing `setup.py` in [issue #176](https://github.com/torbengb/bank2
    - `setup.py`: are the parameters still correct?
    - `MANIFEST.in`: is the list of files to include complete?
 
-2. Run `python setup.py bdist_wheel` to create a _wheel_ distribution. (A wheel is a built package that can be installed without needing to go through the “build” process. Installing wheels is substantially faster for the end user than installing from a source distribution.) You may need to run `sudo pip install wheel` first.
+2. Run `python setup.py bdist_wheel`*) to create a _wheel_ distribution. (A wheel is a built package that can be installed without needing to go through the “build” process. Installing wheels is substantially faster for the end user than installing from a source distribution.) You may need to run `sudo pip install wheel` first.
+   - *) Note: For ease of use, the repo contains a Linux shell script `build.sh` that performs steps 2+3.
 
-3. Upload to test PyPI by running `twine upload --repository-url https://test.pypi.org/legacy/ dist/*`. We have an account named `bank2ynab_username`. The password is not stored on GitHub. 
+3. Upload to test PyPI by running `twine upload --repository-url https://test.pypi.org/legacy/ dist/*`*). We have an account named `bank2ynab_username`. The password is not stored on GitHub. 
    - Omit `--repository-url https://test.pypi.org/legacy/` to upload to production PyPI instead.
 
-4. Check that the project was uploaded by going to https://pypi.org/project/bank2ynab (may take 2 minutes to be updated).
+1. Wait 2 minutes for PyPI to be updated with the uploaded package. 
+
+1. Check that the project was uploaded by going to https://test.pypi.org/project/bank2ynab/#history. (Omit `test.` to see production PyPI.)
+
+1. Before installing the new package, first remove any existing pip installation of the program: `sudo -H pip -y uninstall bank2ynab`.
+
+1. Install the new package from test PyPI: `sudo -H pip install --no-cache-dir --index-url https://test.pypi.org/simple/ bank2ynab`
+   - Omit `--index-url https://test.pypi.org/simple/` for production.
+
+1. Run the package as a stand-alone program to ensure that it works: `bank2ynab`
+
+1. If all of the above succeeds, then repeat steps 3..8 with production PyPI.
+   - Note: The build script mentioned above only works for test, not for production. This is intentional; production uploads should not be made accidentally (prod PyPI has a different password, anyway).
 
 ([source](https://packaging.python.org/tutorials/distributing-packages/#uploading-your-project-to-pypi))
