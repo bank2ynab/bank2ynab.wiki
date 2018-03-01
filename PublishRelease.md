@@ -7,7 +7,7 @@ We can also build packages - see below.
 1. Ensure that the `develop` branch is stable.
 1. Merge `develop` into `master`.
 1. Set the new version number in `master/bank2ynab/__init__.py`. See the correct format in [[VersionNumbers]]!
-1. Create a Python PIP package. ([This is still work in progress!](https://github.com/torbengb/bank2ynab/issues/176))
+1. Create a Python PIP package: see [[Build a package|PublishRelease#build-a-package]] below.
 1. Navigate to Code > Release > Draft a new release.
 1. Enter the version number like `v1.0.0`. See the correct format in [[VersionNumbers]]!
 1. Give the release a title like `bank2ynab v1.0.0`.
@@ -17,9 +17,28 @@ We can also build packages - see below.
 
 ## Build a package
 
-We are implementing `setup.py` in [issue #180](https://github.com/torbengb/bank2ynab/issues/180). This work is not yet complete.
+_This work is not yet complete!_ See [issue #176](https://github.com/torbengb/bank2ynab/issues/176).
 
-This allows us to:
+### Why
 
-- create a distribution package from `master` by checking out that branch and then executing `python setup.py sdist` as [described here](https://the-hitchhikers-guide-to-packaging.readthedocs.io/en/latest/creation.html#creating-your-distribution-file).
+We are implementing `setup.py` in [issue #176](https://github.com/torbengb/bank2ynab/issues/176). This allows us to:
+
+- separate distribution content from development extras (see also [issue 187](https://github.com/torbengb/bank2ynab/issues/187)).
+- create a built package from `master` (see "How" below).
+- upload a built package from `master` to [PyPI](https://pypi.python.org/pypi/pip) (see "How" below).
 - uploading the package with `python setup.py sdist upload` as [described here](https://the-hitchhikers-guide-to-packaging.readthedocs.io/en/latest/creation.html#uploading-your-distribution-file).
+
+### How
+
+1. The `MANIFEST.in` contains the list of files to include in the package. Be sure to review the contents of each file during the release process! Notably:
+   - `__init__.py`: is the version number correct?
+   - `setup.py`: are the parameters still correct?
+   - `MANIFEST.in`: is the list of files to include complete?
+
+2. Run `python setup.py bdist_wheel` to create a _wheel_ distribution. (A wheel is a built package that can be installed without needing to go through the “build” process. Installing wheels is substantially faster for the end user than installing from a source distribution.) You may need to run `sudo pip install wheel` first.
+
+3. Upload to PyPI by running `twine upload dist/*`. We have an account named `bank2ynab_username`. The password is not stored on GitHub. 
+
+4. Check that the project was uploaded by going to https://pypi.org/project/bank2ynab (may take 2 minutes to be updated).
+
+([source](https://packaging.python.org/tutorials/distributing-packages/#uploading-your-project-to-pypi))
