@@ -1,7 +1,7 @@
 I was looking for a useful guideline on when the version number ought to be increased. [A practical take on GitFlow and Semantic Versioning](https://www.fredonism.com/a-practical-take-on-gitflow-and-semantic-versioning) gives us a simple ruleset for this. This page is a mashup of those plus our own:
 
-1. Our version numbers (and Git tags) are named in the pattern of `v1.2.3-suffix`:
-   - Yes, we use the `v` prefix.
+1. Our version numbers (and Git tags) are named in the pattern of `1.2.3-suffix`:
+   - No, we don't use the `v` prefix. PyPI does not allow it.
    - We use [semantic versioning](https://semver.org/), so the numbering is `major.minor.patch`.
      - major increment means backwards-**incompatible** changes.
      - minor increment means backwards-**compatible** changes.
