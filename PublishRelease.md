@@ -37,7 +37,8 @@ We are implementing `setup.py` in [issue #176](https://github.com/torbengb/bank2
 
 2. Run `python setup.py bdist_wheel` to create a _wheel_ distribution. (A wheel is a built package that can be installed without needing to go through the “build” process. Installing wheels is substantially faster for the end user than installing from a source distribution.) You may need to run `sudo pip install wheel` first.
 
-3. Upload to PyPI by running `twine upload dist/*`. We have an account named `bank2ynab_username`. The password is not stored on GitHub. 
+3. Upload to test PyPI by running `twine upload --repository-url https://test.pypi.org/legacy/ dist/*`. We have an account named `bank2ynab_username`. The password is not stored on GitHub. 
+   - Omit `--repository-url https://test.pypi.org/legacy/` to upload to production PyPI instead.
 
 4. Check that the project was uploaded by going to https://pypi.org/project/bank2ynab (may take 2 minutes to be updated).
 
