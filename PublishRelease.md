@@ -45,7 +45,7 @@ We are implementing `setup.py` in [issue #176](https://github.com/torbengb/bank2
 
 1. Check that the project was uploaded by going to https://test.pypi.org/project/bank2ynab/#history. (Omit `test.` to see production PyPI.)
 
-1. Before installing the new package, first remove any existing pip installation of the program: `sudo -H pip -y uninstall bank2ynab`.
+1. Before installing the new package, first remove any existing pip installation of the program: `sudo -H pip uninstall -y bank2ynab`.
 
 1. Install the new package from test PyPI: `sudo -H pip install --no-cache-dir --index-url https://test.pypi.org/simple/ bank2ynab`
    - Omit `--index-url https://test.pypi.org/simple/` for production.
