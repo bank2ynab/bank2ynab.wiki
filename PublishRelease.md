@@ -56,3 +56,5 @@ We are implementing `setup.py` in [issue #176](https://github.com/torbengb/bank2
    - Note: The build script mentioned above only works for test, not for production. This is intentional; production uploads should not be made accidentally (prod PyPI has a different password, anyway).
 
 ([source](https://packaging.python.org/tutorials/distributing-packages/#uploading-your-project-to-pypi))
+
+**Note:** Although [it is possible](https://stackoverflow.com/questions/47915527/how-to-do-i-delete-edit-a-package-and-its-release-file-list-in-test-pypi-org/49152064#49152064) to remove packages from PyPI, it [should not be done](https://doughellmann.com/blog/2016/02/25/so-youve-released-a-broken-package-to-pypi-what-do-you-do-now/) because it's generally not the right solution. 
