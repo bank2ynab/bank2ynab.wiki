@@ -18,7 +18,7 @@ TL;DR: Tell us the default file name when you download the CSV from your bank, a
 
 ## Dates
 
-Dates are treated in a special way. See DateFormatting for details.
+Dates are treated in a special way. See [[DateFormatting]] for details.
 
 -----
 
