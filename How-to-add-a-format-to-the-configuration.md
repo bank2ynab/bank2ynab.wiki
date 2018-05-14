@@ -1,7 +1,7 @@
 There are two ways to add a new bank format, depending on how involved you want to be in the process.
 
 1. Write the configuration yourself
-2. Submit a response to our bank format survey [NEEDS LINK]
+2. Submit a response to our [bank format survey](https://goo.gl/forms/b7SNwTxmQFfnXlMf2)
 
 
 ## Understanding the default configuration
@@ -84,4 +84,4 @@ YNAB handles dates pretty well on its own, but it's good practice to provide you
 
 ### Plugins
 
-Some banks will require pre-processing to convert to a usable format, e.g. banks using HTML format. There is a plugin system that can be used to process these. The "Plugin" parameter is used to refer to the plugin used. [PLUGIN DOCUMENTATION LINK]
+Some banks will require pre-processing to convert to a usable format, e.g. banks using HTML format. There is a plugin system that can be used to process these. The "Plugin" parameter is used to refer to the plugin used. The plugin system is explained in more detail in its [documentation (linked here)](https://github.com/torbengb/bank2ynab/wiki/WorkingWithPlugins).
