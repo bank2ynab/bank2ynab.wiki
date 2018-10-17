@@ -23,15 +23,15 @@ Dates in file names are parsed using regex. There is a comment block with useful
 
 ## Dates in data rows
 
-Dates in data rows are parsed using `%%` patterns. It's important to note that there must be two `%` for it to work.
+Dates in data rows are parsed using `%` patterns.
 ```
 # DATE COLUMN FORMATS:
-# %%y   2-digit year
-# %%Y   4-digit year
-# %%m   2-digit month
-# %%d   2-digit day
-# %%H   2-digit hour (24h)
-# %%M   2-digit minutes
-# %%S   2-digit seconds
+# %y   2-digit year
+# %Y   4-digit year
+# %m   2-digit month
+# %d   2-digit day
+# %H   2-digit hour (24h)
+# %M   2-digit minutes
+# %S   2-digit seconds
 # .-/:  Specify delimiter as provided in the input
 ```
