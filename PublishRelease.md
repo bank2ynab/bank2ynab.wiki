@@ -10,6 +10,7 @@ We can also build packages - see below.
 1. Create a Python PIP package: see [[Build a package|PublishRelease#build-a-package]] below.
 1. Navigate to Code > Release > [Draft a new release](https://github.com/bank2ynab/bank2ynab/releases/new).
 1. Enter the version number like `1.0.0`. See the correct format in [[VersionNumbers]]!
+1. Choose `target: master`.
 1. Give the release a title like `bank2ynab 1.0.0`.
 1. Write release notes: what noteworthy changes were made since the last release?
 1. Attach the Python PIP package as a "binary" to the release.
