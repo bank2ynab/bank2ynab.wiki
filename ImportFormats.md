@@ -8,6 +8,8 @@ YNAB documentation: [File Based Importing](https://www.youneedabudget.com/fbi/):
 
 We're going to choose CSV because only some banks might offer QFX or QIF formats while most banks offer CSV either as default or as fallback. So CSV is the most common format that makes sense to support.
 
+But it doesn't end with CSV! `bank2ynab` also supports other formats as long as they are readable; it's easy to create a plugin for every format that isn't a straightforward CSV.
+
 ## Formats
 
 `bank2ynab` is ready to support a large amount of bank formats. 
