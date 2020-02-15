@@ -56,7 +56,11 @@ You'll notice that we haven't referenced two of the YNAB categories here - Categ
 
 Some banks don't split Inflow and Outflow and just use negative amounts to indicate Outflow - negative Inflows are automatically processed as Outflows by YNAB, so just refer to it as Inflow.
 
-Some banks take this a step further and indicate whether an amount is an Inflow or Outflow from another column. In this case, use the "Inflow or Outflow Indicator". This takes 3 parameters - the indicator column, inflow indicator, and outflow indicator. 
+Some banks take this a step further and indicate whether an amount is an Inflow or Outflow from another column. In this case, use the "Inflow or Outflow Indicator". This takes 3 parameters - the indicator column (index starting from zero), inflow indicator, and outflow indicator, e.g.
+
+`Inflow or Outflow Indicator = 12,C,D`
+
+Mark the columns with the positive amounts as `Inflow` and the column with the flag as `CDFlag` in the `Input Columns` config parameter.
 
 ### Source File Formatting
 
